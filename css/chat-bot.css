@@ -1,0 +1,346 @@
+/* Estilos para o Bot da Verima Marcas */
+
+/* Container principal */
+.verima-bot-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Botão flutuante */
+.verima-bot-button {
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.verima-bot-button:hover {
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.verima-bot-button i {
+    font-size: 30px;
+}
+
+.bot-notification {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #ff3b30;
+    color: white;
+    font-size: 12px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Janela do chat */
+.verima-bot-chat {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    width: 350px;
+    height: 500px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 40px rgba(0, 0, 0, 0.2);
+    transform: scale(0.9);
+    transform-origin: bottom right;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.verima-bot-chat.active {
+    transform: scale(1);
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* Cabeçalho do chat */
+.verima-bot-header {
+    background-color: #0a4275;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bot-header-info {
+    display: flex;
+    align-items: center;
+}
+
+.bot-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 10px;
+    background-color: white;
+}
+
+.bot-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bot-info h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.bot-info p {
+    margin: 0;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.bot-close {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+}
+
+.bot-close:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Corpo do chat */
+.verima-bot-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    
+    /* Remover background anterior */
+    /* background-color: #e5ddd5;
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH4AkEBDEV6NMBpQAAAJBJREFUOMtjZGBgYBjV4P////8ZcIBdu3YVMTAwNODR0sDAcI1x165dP5ANFBERkWZgYEjCo9mVEV3zmTNncoA4NjZ2ME8SX4ZgZMSnGQScTUxMDmJgYOC7desWvmBGBi9xacYCXhL07P//H2wGBob/2MQYiAUEXUZGRhApeoZzTEyMB5BjA4YjYH+CveQElA1GGBj4AYd0uYQWtCsvAAAAAElFTkSuQmCC"); */
+    
+    /* Novo background com gradiente elegante usando as cores da Verima */
+    background: linear-gradient(135deg, #f5f8fc 0%, #e6eef5 100%);
+    
+    /* Adicionar um padrão sutil */
+    background-image: 
+        radial-gradient(circle at 25px 25px, rgba(10, 66, 117, 0.03) 2px, transparent 0),
+        radial-gradient(circle at 75px 75px, rgba(10, 66, 117, 0.03) 2px, transparent 0);
+    background-size: 100px 100px;
+}
+
+/* Estilos para mensagens */
+.bot-message {
+    margin-bottom: 15px;
+    max-width: 80%;
+    clear: both;
+    position: relative;
+}
+
+.bot-received {
+    float: left;
+    background-color: white;
+    border-radius: 10px 10px 10px 0;
+    padding: 10px 15px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    animation: fadeInLeft 0.3s ease;
+    border-left: 3px solid #0a4275;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.bot-sent {
+    float: right;
+    background-color: #0a4275;
+    color: white;
+    border-radius: 10px 10px 0 10px;
+    padding: 10px 15px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    animation: fadeInRight 0.3s ease;
+    border-right: 3px solid #0d5393;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.bot-sent .message-time {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.message-time {
+    font-size: 11px;
+    color: rgba(0, 0, 0, 0.5);
+    margin-top: 5px;
+    float: right;
+}
+
+/* Digitando indicador */
+.typing-indicator {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px 10px 10px 0;
+    padding: 15px;
+    max-width: 80px;
+    float: left;
+    clear: both;
+    margin-bottom: 15px;
+}
+
+.typing-dot {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.3);
+    margin: 0 2px;
+    animation: typingAnimation 1.4s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(1) {
+    animation-delay: 0s;
+}
+.typing-dot:nth-child(2) {
+    animation-delay: 0.2s;
+}
+.typing-dot:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typingAnimation {
+    0% {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+}
+
+/* Input de mensagem */
+.verima-bot-input {
+    display: flex;
+    padding: 10px;
+    background-color: white;
+    border-top: 1px solid #e0e0e0;
+}
+
+#bot-input {
+    flex: 1;
+    border: none;
+    background-color: #f0f0f0;
+    border-radius: 20px;
+    padding: 10px 15px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+#bot-send {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #0a4275;
+    color: white;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+#bot-send:hover {
+    background-color: #0d5393;
+    transform: scale(1.05);
+}
+
+#bot-send:active {
+    transform: scale(0.95);
+}
+
+/* Botões de opções */
+.bot-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+    clear: both;
+}
+
+.option-button {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 18px;
+    padding: 8px 15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+    max-width: 80%;
+    align-self: flex-start;
+}
+
+.option-button:hover {
+    background-color: #f5f5f5;
+    border-color: #0a4275;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .verima-bot-chat {
+        width: 90vw;
+        height: 70vh;
+        right: 5vw;
+        bottom: 80px;
+    }
+} 

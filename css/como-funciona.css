@@ -1,0 +1,317 @@
+/* Estilos para a página Como Funciona */
+
+.como-funciona-hero {
+    background: linear-gradient(135deg, var(--color-cream) 0%, #f8fafc 100%);
+    padding: 50px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.como-funciona-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, rgba(10, 66, 117, 0.08), transparent);
+}
+
+.como-funciona-hero h1 {
+    color: var(--color-text);
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.como-funciona-hero h1::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--color-accent), var(--color-accent-hover));
+    border-radius: 2px;
+}
+
+.como-funciona-hero .subtitle {
+    color: var(--color-text-light);
+    font-size: 16px;
+    max-width: 650px;
+    margin: 20px auto 0;
+    line-height: 1.5;
+}
+
+.processo-steps {
+    padding: 60px 0;
+    background-color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 10px 0 40px;
+}
+
+.process-card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: var(--shadow-light);
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    height: 100%;
+    border: 1px solid rgba(10, 66, 117, 0.03);
+    overflow: hidden;
+}
+
+.process-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+    border-color: rgba(10, 66, 117, 0.1);
+}
+
+.process-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(to bottom, var(--color-accent), var(--color-accent-hover));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.process-card:hover::before {
+    opacity: 1;
+}
+
+.step-number {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--color-accent);
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+    box-shadow: var(--shadow-light);
+}
+
+.icon-container {
+    color: var(--color-accent);
+    font-size: 18px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.icon-container i {
+    background: linear-gradient(135deg, rgba(10, 66, 117, 0.06) 0%, rgba(30, 91, 141, 0.1) 100%);
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.process-card:hover .icon-container i {
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%);
+    color: white;
+    transform: scale(1.05);
+}
+
+.process-card h3 {
+    color: var(--color-text);
+    font-size: 17px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    padding-right: 30px;
+}
+
+.process-card p {
+    color: var(--color-text-light);
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    opacity: 0.9;
+}
+
+.step-details {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid rgba(10, 66, 117, 0.05);
+    padding-top: 10px;
+}
+
+.step-details li {
+    color: var(--color-text-light);
+    font-size: 12px;
+    padding: 5px 0;
+    display: flex;
+    align-items: center;
+}
+
+.step-details li i {
+    color: var(--color-accent);
+    margin-right: 6px;
+    font-size: 9px;
+}
+
+.cta-como-funciona {
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%);
+    padding: 50px 0;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-como-funciona::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+}
+
+.cta-como-funciona h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.cta-como-funciona p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.9;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-principal {
+    background-color: white;
+    color: var(--color-accent);
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    box-shadow: var(--shadow-light);
+}
+
+.btn-principal:hover {
+    background-color: var(--color-cream);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.btn-whatsapp {
+    background-color: #25d366;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    box-shadow: var(--shadow-light);
+}
+
+.btn-whatsapp:hover {
+    background-color: #20bd5a;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+/* Responsividade melhorada */
+@media (max-width: 1100px) {
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .process-card {
+        padding: 20px;
+    }
+    
+    .step-number {
+        font-size: 18px;
+        width: 35px;
+        height: 35px;
+    }
+    
+    .cta-como-funciona .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cta-como-funciona .cta-buttons a {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    .como-funciona-hero h1 {
+        font-size: 26px;
+    }
+    
+    .como-funciona-hero .subtitle {
+        font-size: 15px;
+    }
+    
+    .cta-como-funciona h2 {
+        font-size: 24px;
+    }
+    
+    .cta-como-funciona p {
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 480px) and (max-width: 768px) {
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+} 

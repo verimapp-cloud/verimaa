@@ -1,0 +1,273 @@
+/* Estilos específicos para a página de Serviços - Verima Marcas */
+
+/* Hero Section */
+.servicos-hero {
+  background: linear-gradient(135deg, var(--color-cream) 0%, #ffffff 100%);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.servicos-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.servicos-hero-content p {
+  font-size: 1.25rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grid de Serviços */
+.servicos-grid {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.servicos-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.servico-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-light);
+}
+
+.servico-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-medium);
+  border-color: var(--color-accent);
+}
+
+.servico-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  color: white;
+  font-size: 2rem;
+}
+
+.servico-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.servico-descricao {
+  color: #666;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.servico-itens {
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.servico-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: var(--color-text);
+}
+
+.servico-item i {
+  color: var(--color-accent);
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.btn-servico {
+  background: var(--color-accent);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-servico:hover {
+  background: var(--color-accent-hover);
+  transform: translateY(-1px);
+}
+
+/* Seção de Serviços Adicionais */
+.servicos-adicionais {
+  background: var(--color-cream);
+  padding: 80px 0;
+}
+
+.servicos-adicionais h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.servicos-extras-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.servico-extra {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: var(--shadow-light);
+  transition: all 0.3s ease;
+}
+
+.servico-extra:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-medium);
+}
+
+.servico-extra-icon {
+  width: 64px;
+  height: 64px;
+  background: var(--color-accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.servico-extra h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.servico-extra p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* CTA Section */
+.servicos-cta {
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%);
+  padding: 80px 0;
+  text-align: center;
+  color: white;
+}
+
+.servicos-cta h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.servicos-cta p {
+  font-size: 1.125rem;
+  margin-bottom: 32px;
+  opacity: 0.9;
+}
+
+.servicos-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-principal {
+  background: white;
+  color: var(--color-accent);
+  padding: 16px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn-principal:hover {
+  background: var(--color-cream);
+  transform: translateY(-2px);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .servicos-hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .servicos-hero-content p {
+    font-size: 1.125rem;
+  }
+  
+  .servicos-cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .servico-card {
+    padding: 24px;
+  }
+  
+  .servicos-extras-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .servicos-cta h2 {
+    font-size: 2rem;
+  }
+  
+  .servicos-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .servicos-hero {
+    padding: 60px 0;
+  }
+  
+  .servicos-hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .servico-card {
+    padding: 20px;
+  }
+  
+  .servico-icon {
+    width: 64px;
+    height: 64px;
+    font-size: 1.5rem;
+  }
+}
+
